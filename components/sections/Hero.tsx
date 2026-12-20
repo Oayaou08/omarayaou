@@ -11,7 +11,9 @@ export function Hero() {
     >
       <div className="absolute inset-0 -z-20 slow-zoom">
         <Parallax speed={0.14} className="absolute inset-x-0 -bottom-[12%] -top-[12%]">
-          <Photo slot="hero" priority sizes="100vw" />
+          <div className="absolute inset-0 -translate-y-[8%] md:-translate-y-[9%]">
+            <Photo slot="hero" priority sizes="100vw" />
+          </div>
         </Parallax>
       </div>
       {/* Superposición oscura sutil para garantizar la legibilidad */}

@@ -96,7 +96,7 @@ export function Story() {
 
             {block.photo && (
               <Reveal className="mt-16 md:mt-24">
-                <div className="relative aspect-[16/9] w-full overflow-hidden bg-coal md:aspect-[21/9]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-coal md:aspect-[16/9]">
                   <Parallax speed={0.1} className="absolute inset-x-0 -bottom-[10%] -top-[10%]">
                     <Photo slot={block.photo} sizes="(min-width: 1536px) 1400px, 100vw" />
                   </Parallax>

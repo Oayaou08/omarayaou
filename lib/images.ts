@@ -23,23 +23,25 @@ export type ImageSlot = {
 const slots = {
   hero: {
     kind: "omar",
-    alt: "Retrato de Omar",
-    src: null,
-    focus: "50% 30%",
+    alt: "Retrato de Omar con una camiseta del Grup d'Habitatge de Sants",
+    src: "/img/omar/retrato.jpg",
+    focus: "44% 30%",
     hint: "Retrato horizontal o vertical de Omar, alta resolución (mín. 2400 px de ancho).",
   },
   "intro-omar": {
     kind: "omar",
-    alt: "Omar, retrato",
-    src: null,
-    focus: "50% 25%",
+    alt: "Omar hablando ante un micrófono en una sala del Parlament de Catalunya",
+    src: "/img/omar/parlament.jpg",
+    focus: "57% 20%",
     hint: "Retrato vertical de Omar, distinto al de portada.",
   },
   "intro-context": {
     kind: "stock",
-    alt: "Luz entrando por una ventana en una habitación",
-    src: null,
-    hint: "Pixabay · luz entrando por una ventana, interior sobrio, tonos cálidos.",
+    alt: "Bombilla de filamento encendida con una luz cálida",
+    src: "/img/stock/bombilla-pixabay.jpg",
+    focus: "58% 50%",
+    credit: "Bombilla de filamento: Pixabay",
+    hint: "Pixabay · luz cálida, tonos de hogar.",
   },
   "story-1": {
     kind: "omar",
@@ -49,8 +51,9 @@ const slots = {
   },
   "story-2": {
     kind: "omar",
-    alt: "Omar durante una intervención pública",
-    src: null,
+    alt: "Omar interviniendo ante un micrófono en el Parlament de Catalunya",
+    src: "/img/omar/parlament.jpg",
+    focus: "54% 12%",
     hint: "Foto real de Omar (por ejemplo, rueda de prensa o acto con vecinos), con permiso de su autor.",
   },
   "ctx-1": {
@@ -70,6 +73,13 @@ const slots = {
     alt: "Manos de varias personas unidas",
     src: null,
     hint: "Pixabay · manos unidas o silueta humana (sin rostros reconocibles).",
+  },
+  message: {
+    kind: "omar",
+    alt: "Omar interviniendo con un micrófono en un acto público",
+    src: "/img/omar/acto-publico.jpg",
+    focus: "50% 30%",
+    hint: "Foto real de Omar interviniendo en un acto.",
   },
   statement: {
     kind: "omar",

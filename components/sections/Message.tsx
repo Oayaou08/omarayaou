@@ -1,3 +1,4 @@
+import { Photo } from "@/components/Photo";
 import { Reveal } from "@/components/Reveal";
 import { press, quotes } from "@/lib/content";
 
@@ -15,6 +16,16 @@ export function Message() {
             <h2 id="message-title" className="display mt-6 text-[clamp(2.4rem,5.6vw,5.2rem)]">
               Respirar es tener un lugar al que volver.
             </h2>
+          </Reveal>
+          <Reveal delay={200}>
+            <figure className="mt-14 max-w-sm">
+              <div className="relative aspect-[3/2] overflow-hidden bg-coal">
+                <Photo slot="message" sizes="(min-width: 768px) 24rem, 90vw" />
+              </div>
+              <figcaption className="mt-3 font-sans text-xs text-bone/55">
+                Omar, interviniendo en un acto público.
+              </figcaption>
+            </figure>
           </Reveal>
         </div>
 

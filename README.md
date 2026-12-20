@@ -22,7 +22,7 @@ npm run build && npm start      # servidor Node
 
 ## Antes de publicar (checklist)
 
-1. **Fotos reales de Omar** → copia los archivos a `public/img/omar/` y escribe la ruta en `src` de cada slot en `lib/images.ts` (`hero`, `intro-omar`, `story-1`, `story-2`, `statement`, `closing`). Sin `src` se ve un marcador identificado. Usa fotos propias o con permiso expreso de su autor; si hay autoría que acreditar, rellena `credit` (sale en el pie).
+1. **Fotos** → ya colocadas: `hero` (retrato), `intro-omar` y `story-2` (Parlament), `message` (acto público) e `intro-context` (bombilla, Pixabay). Siguen como marcador identificado: `story-1`, `ctx-1..3`, `statement`, `closing`. Las fotos de Omar son de baja resolución (275–713 px): sustituye por originales en mayor tamaño. Si proceden de prensa, confirma y acredita a su autor/medio (`credit` en `lib/images.ts`). Verifica autor y licencia de la imagen de Pixabay.
 2. **Imágenes complementarias** (`intro-context`, `ctx-1..3`) → descárgalas de Pixabay tú mismo, comprueba su licencia y regístrala en `credit`. No se han incluido porque no se pudieron verificar desde el entorno de desarrollo.
 3. **Textos propios de Omar** → si quiere escribir su presentación, añádela en `components/sections/Intro.tsx`.
 4. **Contacto** → `lib/site.ts`, campo `contact` (déjalo en `null` hasta tener datos y autorización).

@@ -5,17 +5,17 @@
 export const site = {
   name: "OMAR",
   fullName: "Omar Ayaou Ouahdane",
-  tagline: "Una historia humana. Una realidad que merece ser escuchada.",
+  tagline: "Lo colectivo lo cambia todo. Acción, resistencia y solidaridad en defensa de los derechos y la justicia social.",
   description:
-    "La historia de Omar Ayaou Ouahdane, joven de Cataluña, tras el desahucio de su familia en noviembre de 2025. Hechos documentados, testimonios y prensa verificada.",
+    "Omar Ayaou Ouahdane tiene 18 años y defiende el derecho a una vivienda digna junto a movimientos sociales. Su recorrido, con hechos documentados, testimonios y prensa verificada.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
   locale: "es_ES",
   /** Última vez que se comprobaron fuentes y enlaces. */
   verifiedOn: { iso: "2026-12-19", label: "19 de diciembre de 2026" },
   share: {
     label: "COMPARTIR ESTA HISTORIA",
-    title: "OMAR — Una historia humana",
-    text: "La historia de Omar Ayaou Ouahdane: una realidad que merece ser escuchada.",
+    title: "OMAR — Lo colectivo lo cambia todo",
+    text: "Omar Ayaou Ouahdane reclama el acceso a una vivienda y defiende el derecho a una vivienda digna. Lo colectivo lo cambia todo.",
   },
   /**
    * Contacto. Déjalo en null hasta tener los datos y la autorización para publicarlos.

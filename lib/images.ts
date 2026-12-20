@@ -1,7 +1,7 @@
 /**
  * Mapa de imágenes de la web.
  *
- * - `src: null`  → se muestra un marcador claramente identificado.
+ * - `src: null`  → se muestra un marcador claramente identificado (ahora ninguna imagen lo usa).
  * - Para activar una imagen: copia el archivo a /public/img/... y escribe su ruta en `src`
  *   (por ejemplo "/img/omar/hero.jpg"). Rellena también `credit` si la licencia lo exige.
  *
@@ -23,17 +23,17 @@ export type ImageSlot = {
 const slots = {
   hero: {
     kind: "omar",
-    alt: "Retrato de Omar con una camiseta del Grup d'Habitatge de Sants",
-    src: "/img/omar/retrato.jpg",
-    focus: "44% 30%",
-    hint: "Retrato horizontal o vertical de Omar, alta resolución (mín. 2400 px de ancho).",
+    alt: "Omar sentado en una plaza, con una camiseta negra del Grup d'Habitatge de Sants con el lema «Stop desnonaments»",
+    src: "/img/omar/retrato-calle.jpg",
+    focus: "54% 22%",
+    hint: "Retrato de Omar, alta resolución.",
   },
   "intro-omar": {
     kind: "omar",
-    alt: "Omar hablando ante un micrófono en una sala del Parlament de Catalunya",
-    src: "/img/omar/parlament.jpg",
-    focus: "57% 20%",
-    hint: "Retrato vertical de Omar, distinto al de portada.",
+    alt: "Retrato de Omar con una camiseta del Grup d'Habitatge de Sants",
+    src: "/img/omar/retrato.jpg",
+    focus: "46% 30%",
+    hint: "Retrato de Omar.",
   },
   "intro-context": {
     kind: "stock",
@@ -41,59 +41,37 @@ const slots = {
     src: "/img/stock/bombilla-pixabay.jpg",
     focus: "58% 50%",
     credit: "Bombilla de filamento: Pixabay",
-    hint: "Pixabay · luz cálida, tonos de hogar.",
-  },
-  "story-1": {
-    kind: "omar",
-    alt: "Omar en un momento de su vida cotidiana",
-    src: null,
-    hint: "Foto real de Omar (cotidiana o de un acto público).",
+    hint: "Pixabay · luz cálida.",
   },
   "story-2": {
     kind: "omar",
     alt: "Omar interviniendo ante un micrófono en el Parlament de Catalunya",
     src: "/img/omar/parlament.jpg",
-    focus: "54% 12%",
-    hint: "Foto real de Omar (por ejemplo, rueda de prensa o acto con vecinos), con permiso de su autor.",
-  },
-  "ctx-1": {
-    kind: "stock",
-    alt: "Calle de una ciudad al amanecer",
-    src: null,
-    hint: "Pixabay · paisaje urbano al amanecer, sin personas identificables.",
-  },
-  "ctx-2": {
-    kind: "stock",
-    alt: "Camino entre edificios con luz suave",
-    src: null,
-    hint: "Pixabay · camino o calle vacía con luz suave.",
-  },
-  "ctx-3": {
-    kind: "stock",
-    alt: "Manos de varias personas unidas",
-    src: null,
-    hint: "Pixabay · manos unidas o silueta humana (sin rostros reconocibles).",
+    focus: "54% 30%",
+    hint: "Omar en el Parlament.",
   },
   message: {
     kind: "omar",
     alt: "Omar interviniendo con un micrófono en un acto público",
     src: "/img/omar/acto-publico.jpg",
     focus: "50% 30%",
-    hint: "Foto real de Omar interviniendo en un acto.",
+    hint: "Omar en un acto público.",
   },
   statement: {
-    kind: "omar",
-    alt: "Omar, mirada al frente",
-    src: null,
-    focus: "50% 30%",
-    hint: "Retrato de impacto de Omar, composición con espacio negativo.",
+    kind: "stock",
+    alt: "Larga escalera de piedra con barandilla, iluminada por una farola al fondo",
+    src: "/img/stock/escaleras-pixabay.jpg",
+    focus: "50% 14%",
+    credit: "Escalera nocturna: desertrose7, Pixabay",
+    hint: "Pixabay · escalera nocturna.",
   },
   closing: {
-    kind: "omar",
-    alt: "Omar en el cierre de la historia",
-    src: null,
-    focus: "50% 35%",
-    hint: "Foto de cierre de Omar, tono esperanzador.",
+    kind: "stock",
+    alt: "Pasarela de madera y acero al amanecer, con una persona caminando a contraluz",
+    src: "/img/stock/amanecer-pasarela-pixabay.jpg",
+    focus: "70% 62%",
+    credit: "Pasarela al amanecer: paco111, Pixabay",
+    hint: "Pixabay · pasarela al amanecer.",
   },
 } satisfies Record<string, ImageSlot>;
 

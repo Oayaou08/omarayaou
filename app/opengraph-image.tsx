@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "OMAR — Una historia humana";
+export const alt = "OMAR — Lo colectivo lo cambia todo";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -20,11 +20,11 @@ export default function OpenGraphImage() {
           color: "#f2eee6",
         }}
       >
-        <div style={{ fontSize: 220, letterSpacing: "-0.02em", lineHeight: 0.9, fontFamily: "serif" }}>
-          OMAR
+        <div style={{ fontSize: 120, letterSpacing: "-0.02em", lineHeight: 0.95, fontFamily: "serif", textTransform: "uppercase" }}>
+          Lo colectivo lo cambia todo.
         </div>
-        <div style={{ marginTop: 28, fontSize: 38, color: "#d9cdb8", fontFamily: "serif" }}>
-          Una historia humana. Una realidad que merece ser escuchada.
+        <div style={{ marginTop: 28, fontSize: 34, color: "#d9cdb8", fontFamily: "serif" }}>
+          Omar · Acción, resistencia y solidaridad en defensa de los derechos y la justicia social.
         </div>
         <div style={{ marginTop: 36, width: 120, height: 3, background: "#b08f6e" }} />
       </div>

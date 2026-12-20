@@ -24,6 +24,7 @@ export function Photo({ slot, priority = false, sizes = "100vw", className = "" 
         fill
         priority={priority}
         sizes={sizes}
+        quality={90}
         className={`object-cover ${className}`}
         style={{ objectPosition: focus }}
       />

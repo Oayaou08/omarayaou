@@ -1,5 +1,4 @@
 import { Photo } from "@/components/Photo";
-import { Parallax } from "@/components/Parallax";
 import { Reveal } from "@/components/Reveal";
 import { Tag } from "@/components/Tag";
 import { claimKinds, press, story, type ClaimKind } from "@/lib/content";
@@ -36,11 +35,11 @@ export function Story() {
     <section id="historia" aria-labelledby="story-title" className="relative bg-ink">
       <div className="mx-auto max-w-[110rem] px-5 pb-10 pt-28 sm:px-10 md:pt-44">
         <Reveal>
-          <p className="eyebrow text-clay">La historia</p>
+          <p className="eyebrow text-clay">Recorrido</p>
         </Reveal>
         <Reveal delay={120}>
           <h2 id="story-title" className="display mt-6 max-w-[16ch] text-[clamp(2.6rem,7vw,6.8rem)]">
-            Una cronología, con sus fuentes.
+            Un recorrido, con sus fuentes.
           </h2>
         </Reveal>
 
@@ -95,11 +94,9 @@ export function Story() {
             </div>
 
             {block.photo && (
-              <Reveal className="mt-16 md:mt-24">
-                <div className="relative aspect-[4/3] w-full overflow-hidden bg-coal md:aspect-[16/9]">
-                  <Parallax speed={0.1} className="absolute inset-x-0 -bottom-[10%] -top-[10%]">
-                    <Photo slot={block.photo} sizes="(min-width: 1536px) 1400px, 100vw" />
-                  </Parallax>
+              <Reveal className="mt-16 grid md:mt-20 md:grid-cols-12 md:gap-10">
+                <div className="relative aspect-[3/2] w-full overflow-hidden bg-coal md:col-span-7 md:col-start-5">
+                  <Photo slot={block.photo} sizes="(min-width: 768px) 640px, 90vw" />
                 </div>
               </Reveal>
             )}

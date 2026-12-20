@@ -10,20 +10,20 @@ export function Message() {
       <div className="mx-auto grid max-w-[110rem] gap-16 px-5 py-28 sm:px-10 md:grid-cols-12 md:py-44">
         <div className="md:col-span-5">
           <Reveal>
-            <p className="eyebrow text-clay">El mensaje</p>
+            <p className="eyebrow text-clay">Lo que defiende</p>
           </Reveal>
           <Reveal delay={120}>
             <h2 id="message-title" className="display mt-6 text-[clamp(2.4rem,5.6vw,5.2rem)]">
-              Respirar es tener un lugar al que volver.
+              Un derecho se defiende en común.
             </h2>
           </Reveal>
           <Reveal delay={200}>
-            <figure className="mt-14 max-w-sm">
+            <figure className="mt-14 max-w-[17.2rem]">
               <div className="relative aspect-[3/2] overflow-hidden bg-coal">
-                <Photo slot="message" sizes="(min-width: 768px) 24rem, 90vw" />
+                <Photo slot="message" sizes="276px" />
               </div>
               <figcaption className="mt-3 font-sans text-xs text-bone/55">
-                Omar, interviniendo en un acto público.
+                Omar, en un acto público.
               </figcaption>
             </figure>
           </Reveal>
@@ -32,17 +32,18 @@ export function Message() {
         <div className="space-y-8 md:col-span-6 md:col-start-7">
           <Reveal>
             <p className="prose-editorial text-bone/90">
-              Con una dirección estable se puede dormir, estudiar, hacer fisioterapia, guardar una
-              medicación en la nevera. Lo demás —los plazos, las competencias, los expedientes— son
-              formas de organizar una respuesta que, para quien espera, no admite demasiada espera.
+              Para Omar, el acceso a una vivienda y el derecho a una vivienda digna no son un favor
+              ni un trámite: son la base para estudiar, trabajar, participar y organizarse. Por eso
+              no lo plantea como un asunto individual, sino como algo que se reclama y se gana
+              entre muchos.
             </p>
           </Reveal>
           <Reveal delay={120}>
             <p className="prose-editorial text-bone/90">
-              Omar no está solo en esta búsqueda. Ha agradecido públicamente el acompañamiento del
-              Grup d’Habitatge de Sants, la empatía de su profesorado y el trato recibido en su
-              barrio. La esperanza de esta historia está en esos gestos concretos y en que haya
-              quien la escuche hasta el final.
+              Lo hace acompañado de otras personas y colectivos. Ha agradecido públicamente el apoyo
+              del Grup d’Habitatge de Sants, la empatía de su profesorado y el trato recibido en
+              su barrio. Su recorrido como activista acaba de empezar, y empieza así: dando la cara
+              y reclamando lo que corresponde.
             </p>
           </Reveal>
           <Reveal delay={240}>

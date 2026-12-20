@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — Una historia humana`,
+    default: `${site.name} — Lo colectivo lo cambia todo`,
     template: `%s · ${site.name}`,
   },
   description: site.description,
@@ -20,12 +20,12 @@ export const metadata: Metadata = {
     locale: site.locale,
     url: "/",
     siteName: site.name,
-    title: `${site.name} — Una historia humana`,
+    title: `${site.name} — Lo colectivo lo cambia todo`,
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — Una historia humana`,
+    title: `${site.name} — Lo colectivo lo cambia todo`,
     description: site.description,
   },
 };

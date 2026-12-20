@@ -22,8 +22,8 @@ npm run build && npm start      # servidor Node
 
 ## Antes de publicar (checklist)
 
-1. **Fotos** → ya colocadas: `hero` (retrato), `intro-omar` y `story-2` (Parlament), `message` (acto público) e `intro-context` (bombilla, Pixabay). Siguen como marcador identificado: `story-1`, `ctx-1..3`, `statement`, `closing`. Las fotos de Omar son de baja resolución (275–713 px): sustituye por originales en mayor tamaño. Si proceden de prensa, confirma y acredita a su autor/medio (`credit` en `lib/images.ts`). Verifica autor y licencia de la imagen de Pixabay.
-2. **Imágenes complementarias** (`intro-context`, `ctx-1..3`) → descárgalas de Pixabay tú mismo, comprueba su licencia y regístrala en `credit`. No se han incluido porque no se pudieron verificar desde el entorno de desarrollo.
+1. **Fotos** → todas las ranuras tienen imagen: `hero` (retrato en alta resolución), `intro-omar`, `story-2` (Parlament), `message` (acto público) y tres complementarias de Pixabay (`intro-context`, `statement`, `closing`). Las fotos de Omar `parlament`, `retrato` y `acto-publico` son de baja resolución (713, 679 y 275 px): sustituye por originales. Si proceden de prensa, confirma y acredita a su autor/medio (`credit` en `lib/images.ts`). Verifica autor y licencia de las imágenes de Pixabay.
+2. **Imágenes complementarias** → créditos genéricos puestos en `credit`; comprueba la licencia de cada una en Pixabay antes de publicar.
 3. **Textos propios de Omar** → si quiere escribir su presentación, añádela en `components/sections/Intro.tsx`.
 4. **Contacto** → `lib/site.ts`, campo `contact` (déjalo en `null` hasta tener datos y autorización).
 5. **Páginas legales** → `/privacidad` y `/aviso-legal` son plantillas con aviso "texto pendiente": redáctalas (RGPD/LSSI-CE) y retira el aviso. Están en `noindex`.

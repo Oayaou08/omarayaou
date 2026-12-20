@@ -17,15 +17,15 @@ export function CallToAction() {
           <Photo slot="closing" sizes="100vw" />
         </Parallax>
       </div>
-      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/70 to-ink/60" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/55 to-ink/50" />
 
       <div className="mx-auto w-full max-w-[110rem] px-5 py-32 sm:px-10">
         <Reveal>
           <h2
             id="cta-title"
-            className="display-caps max-w-[18ch] text-[clamp(2.6rem,8.2vw,8rem)] leading-[0.98]"
+            className="display-caps max-w-[16ch] text-[clamp(2.6rem,8.2vw,8rem)] leading-[0.98]"
           >
-            Las historias importantes no deberían pasar desapercibidas.
+            El acceso a una vivienda digna se defiende entre todos.
           </h2>
         </Reveal>
 

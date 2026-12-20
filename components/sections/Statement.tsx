@@ -17,7 +17,7 @@ export function Statement() {
           <Photo slot="statement" sizes="100vw" />
         </Parallax>
       </div>
-      <div aria-hidden className="absolute inset-0 -z-10 bg-ink/65" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-ink/55" />
       {/* Transición cinematográfica hacia la sección siguiente (más clara) */}
       <div
         aria-hidden
@@ -32,16 +32,16 @@ export function Statement() {
         <Reveal>
           <h2
             id="statement-title"
-            className="display-caps max-w-[14ch] text-[clamp(3rem,11.5vw,11rem)] leading-[0.92]"
+            className="display-caps max-w-[15ch] text-[clamp(2.8rem,10.5vw,10rem)] leading-[0.94]"
           >
-            Una historia que merece ser escuchada.
+            Una vivienda digna es un derecho.
           </h2>
         </Reveal>
 
         <Reveal delay={250}>
           <div className="mt-14 max-w-[52ch] border-l border-bone/40 pl-6">
             <p className="font-sans text-lg leading-relaxed text-bone/90">
-              Lo que Omar pide cabe en una frase.
+              Omar reclama el acceso a una vivienda y defiende el derecho a una vivienda digna. Lo dice así:
             </p>
             <blockquote className="display mt-4 text-[clamp(1.6rem,3.4vw,2.8rem)] leading-tight">
               <p lang="ca">«{quotes.house.original}»</p>

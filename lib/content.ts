@@ -113,20 +113,15 @@ export type StoryBlock = {
   dateISO?: string;
   title: string;
   claims: Claim[];
-  photo?: "story-1" | "story-2";
+  photo?: "story-2";
 };
 
 export const story: StoryBlock[] = [
   {
     id: "antes",
     dateLabel: "Hasta 2025",
-    title: "Antes de perder la casa",
+    title: "El punto de partida",
     claims: [
-      {
-        kind: "institucional",
-        text: "El equipo del Hospital Universitari Vall d’Hebron atiende a Omar desde que tenía tres años, según la neuropediatra que coordina su seguimiento.",
-        sources: ["directa"],
-      },
       {
         kind: "version",
         text: "Fuentes municipales de Badalona indican que sus servicios sociales hacen seguimiento de la familia desde 2016.",
@@ -170,12 +165,11 @@ export const story: StoryBlock[] = [
   {
     id: "itinerancia",
     dateLabel: "Nov 2025 – mayo 2026",
-    title: "Meses de alojamientos provisionales",
-    photo: "story-1",
+    title: "Meses sin una vivienda estable",
     claims: [
       {
         kind: "testimonio",
-        text: "Durante unos dos meses, la familia pasó por El Masnou, Mataró y Tarragona: compartió pisos y habitaciones y llegó a dormir en un coche.",
+        text: "Durante unos dos meses, la familia pasó por El Masnou, Mataró y Tarragona, compartiendo pisos y habitaciones, y llegó a dormir en un coche.",
         sources: ["linia", "tarragona"],
       },
       {
@@ -189,7 +183,7 @@ export const story: StoryBlock[] = [
     id: "sindic",
     dateLabel: "29 abr 2026",
     dateISO: "2026-04-29",
-    title: "El Síndic de Greuges abre una actuación de oficio",
+    title: "El Síndic de Greuges actúa de oficio",
     claims: [
       {
         kind: "hecho",
@@ -207,7 +201,7 @@ export const story: StoryBlock[] = [
     id: "hostal",
     dateLabel: "18 may 2026",
     dateISO: "2026-05-18",
-    title: "Un hostal en Barcelona, prorrogado mes a mes",
+    title: "Un hostal, prorrogado mes a mes",
     claims: [
       {
         kind: "hecho",
@@ -216,7 +210,7 @@ export const story: StoryBlock[] = [
       },
       {
         kind: "testimonio",
-        text: "Omar lo describe como el mejor lugar en el que habían vivido en esos meses, aunque fuera una habitación con literas.",
+        text: "Omar lo describe como el mejor alojamiento de esos meses, aunque fuera una habitación con literas.",
         sources: ["linia"],
       },
     ],
@@ -225,12 +219,12 @@ export const story: StoryBlock[] = [
     id: "parlament",
     dateLabel: "22 oct 2026",
     dateISO: "2026-10-22",
-    title: "La historia llega al Parlament",
+    title: "Omar toma la palabra en el Parlament",
     photo: "story-2",
     claims: [
       {
         kind: "hecho",
-        text: "En una rueda de prensa en el Parlament de Catalunya, los grupos de Comuns y la CUP y sindicatos de vivienda piden a la Generalitat una solución residencial estable y urgente para la familia.",
+        text: "En una rueda de prensa en el Parlament de Catalunya, con la presencia de Omar, los grupos de Comuns y la CUP y sindicatos de vivienda piden a la Generalitat una solución residencial estable y urgente para la familia.",
         sources: ["linia", "tarragona"],
       },
       {
@@ -253,7 +247,7 @@ export const story: StoryBlock[] = [
   {
     id: "un-ano-despues",
     dateLabel: "27 oct – 1 dic 2026",
-    title: "Un año después",
+    title: "Un año después, la reclamación sigue",
     claims: [
       {
         kind: "hecho",
@@ -298,10 +292,10 @@ export const quotes = {
 };
 
 export const nav = [
-  { href: "#introduccion", label: "Introducción" },
-  { href: "#historia", label: "La historia" },
-  { href: "#contexto", label: "El contexto" },
+  { href: "#introduccion", label: "Quién es Omar" },
+  { href: "#historia", label: "Recorrido" },
+  { href: "#contexto", label: "Contexto" },
   { href: "#prensa", label: "Prensa" },
-  { href: "#mensaje", label: "El mensaje" },
+  { href: "#mensaje", label: "Lo que defiende" },
   { href: "#compartir", label: "Compartir" },
 ];
